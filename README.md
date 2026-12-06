@@ -25,6 +25,7 @@ Arabic is the 5th most spoken language in the world with 400M+ speakers, yet the
 - **[Tarmeez Academy](https://www.youtube.com/@TarmeezAcademy)** — Laravel, Vue.js, Flutter
 - **[Mahmoud Adel](https://www.youtube.com/@MahmoudAdel)** — JavaScript و Node.js
 - **[Mahara Tech](https://maharatech.gov.eg/)** — منصة مصرية حكومية مجانية
+- **[برهان](https://mtg9ing.github.io/burhan-js/)** — مرجع JavaScript بالعربي: كل مثال بيتشغّل والناتج منسوخ من تشغيل حقيقي، وتمرين بعد كل درس
 
 ---
 
