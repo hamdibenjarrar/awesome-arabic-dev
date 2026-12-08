@@ -60,6 +60,7 @@ Arabic is the 5th most spoken language in the world with 400M+ speakers, yet the
 - **[FARASA](https://farasa.qcri.org/)** — Arabic NLP toolkit from Qatar Computing Research
 - **[AraBERT](https://github.com/aub-mind/arabert)** — BERT model pre-trained on Arabic text
 - **[arabic-reshaper](https://github.com/mpcabd/python-arabic-reshaper)** — Reshape Arabic text for correct rendering
+- **[HumanPen](https://humanpen.net)** — Freemium document AI that rewrites DOCX/PPTX in place in the original language across **35 languages including Arabic** (native rewrite, not machine translation); open-source Agent Skill: [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill). / *أداة مدفوعة جزئياً لإعادة صياغة مستندات DOCX وPPTX مباشرة بلغة المستند الأصلية بما فيها العربية (35 لغة؛ إعادة كتابة أصلية وليست ترجمة آلية)*
 
 ---
 
