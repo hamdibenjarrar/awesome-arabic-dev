@@ -69,6 +69,7 @@ Arabic is the 5th most spoken language in the world with 400M+ speakers, yet the
 - **[linuxscout](https://github.com/linuxscout)** — Many Arabic NLP open source tools
 - **[npmx.dev](https://github.com/npmx-dev/npmx.dev)** — Arabic locale i18n contributions welcome!
 - **[Hsoub](https://github.com/Hsoub)** — منتجات أكاديمية حسوب
+- **[Arabic SEO Checker](https://github.com/sonoa-agency/arabic-seo-checker)** — Open-source SEO checker for Arabic pages: RTL direction, hreflang/x-default, Arabic title and description length, canonical. أداة مفتوحة المصدر تفحص أساسيات السيو في الصفحات العربية. No dependencies.
 
 ---
 
